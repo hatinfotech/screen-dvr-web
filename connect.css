@@ -1,0 +1,10 @@
+#remotePanel[hidden],#remoteWorkspace[hidden]{display:none!important}
+.remote-panel{min-height:100dvh;display:grid;align-items:center;justify-items:center;padding:22px}
+.remote-card{width:min(100%,520px);padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.remote-brand{display:flex;align-items:center;gap:10px;margin-bottom:22px}.remote-brand img{border-radius:9px}.remote-brand h1{font-size:22px}.remote-brand [data-pwa-install]{margin-left:auto;font-size:12px}
+.remote-heading{display:flex;justify-content:space-between;align-items:center;gap:8px}.remote-heading h2{margin:0}.remote-heading button{font-size:12px}
+.remote-devices{display:grid;gap:7px;margin:10px 0 18px}.remote-devices p{margin:9px 0}.remote-device{display:flex;gap:6px;align-items:stretch}.remote-device-select{text-align:left;flex:1;display:grid;gap:2px;min-width:0}.remote-device-select small,.remote-device-select strong{overflow-wrap:anywhere}.remote-remove{font-size:12px}
+.remote-form{display:grid;gap:12px}.remote-form .remote-test{display:flex;justify-content:flex-end;margin-top:-6px}.remote-test button{font-size:12px}.remote-form #remoteStatus{margin:0;min-height:20px;font-size:13px;overflow-wrap:anywhere}
+.remote-card>small{display:block;margin-top:14px;line-height:1.5}.remote-brand [hidden],[data-pwa-help][hidden]{display:none!important}
+.remote-direct{display:inline-block;font-size:12px;color:var(--accent);text-decoration:none}.remote-direct:hover{text-decoration:underline}
+@media(max-width:480px){.remote-panel{padding:12px;align-items:start}.remote-card{padding:16px}.remote-brand{flex-wrap:wrap}.remote-form{gap:10px}}
